@@ -1,0 +1,170 @@
+﻿unique_benchmark,benchmark_link
+AID and EuroSAT,https://captain-whu.github.io/AID/
+AgriPotential,Google не нашел результатов
+Airbus Ship Detection,https://arxiv.org/abs/2503.14534
+Augsburg and Houston 2018,https://github.com/zhu-xlab/augsburg_Multimodal_Data_Set_MDaS
+BRIGHT,https://arxiv.org/html/2501.06019v1
+BRSIC,https://github.com/ceholden/open-geo-tutorial
+Berlin and Houston2018,https://zenodo.org/records/10891137
+BigEarthNet,https://bigearth.net/
+BigEarthNet-S2,https://bigearth.net/
+BlessemFlood21,https://arxiv.org/html/2504.20203v1
+CC-Foundation,https://github.com/meize0729/ccexpert
+CDVQA,https://github.com/like413/vista
+CHN-Econ,https://www.researchgate.net/publication/407323771_AEF-Econ_Toward_Plug-and-Play_Socioeconomic_Foundation_Embeddings_from_AlphaEarth_for_Urban_Remote_Sensing
+CLCD,https://github.com/liumency/CropLand-CD
+CLeaRS,https://arxiv.org/html/2604.00820v1
+CUHK Cloud Removal (CUHK-CR),Google не нашел результатов
+Caltech Aerial RGB-Thermal,https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/08026.pdf
+ChangeChat-105k,https://www.emergentmind.com/topics/changechat-105k
+ChangeChat-87k,Google не нашел результатов
+ChangeIMTI,https://arxiv.org/html/2509.23105v1
+CityScale,https://github.com/ucas-dlg/GLD-Road
+DDFA V,https://github.com/Junjue-Wang/LoveDA
+DE-Dataset,https://ieee-dataport.org/documents/de-dataset
+DFC2019,https://ieee-dataport.org/open-access/data-fusion-contest-2019-dfc2019
+DIOR-R-RSVG,https://arxiv.org/html/2609.28230v2
+DLRSD,https://github.com/OMEGAFSL/MS2A2Net
+DOTA,https://captain-whu.github.io/DOTA/
+DOTA-v1.0,https://captain-whu.github.io/DOTA/dataset.html
+DOTA-v1.5,https://captain-whu.github.io/DOTA/
+DOTAv1,https://github.com/ultralytics/ultralytics/blob/main/docs/en/datasets/obb/dota-v2.md
+DSIFN-CD,https://github.com/wgcban/ddpm-cd
+DVCD,https://ieeexplore.ieee.org/document/11336997
+Deep-SAR Oil Spill (SOS) dataset,https://zenodo.org/records/15298010
+DeepLightMD,https://arxiv.org/html/2402.15659
+EarthInstruct,https://arxiv.org/pdf/2505.15818
+EarthMM,https://arxiv.org/html/2605.20090v1
+EuroSAT,https://github.com/phelber/eurosat
+FSC-180k,https://huggingface.co/buckets/nielsr/arxiv-chandra-ocr-full-markdown-20260406/tree/2503/2503.15683.md
+FineGrip,https://arxiv.org/abs/2404.04608
+Flevoland,https://github.com/mqalkhatib/HybridCVNet
+GBSS,https://ieeexplore.ieee.org/document/10641350
+GEO-bench,https://arxiv.org/html/2306.03831v2
+Gaza-change,https://arxiv.org/abs/2511.19035
+Geo-CoT380k,https://huggingface.co/minglanga/RSThinker
+GeoLLM-QA,https://github.com/Jack-bo1220/Awesome-Remote-Sensing-Foundation-Models
+GeoMMBench,https://github.com/Shihao-Cheng/GeoMMAgent
+GeoMeld,https://github.com/MaramAI/GeoMeld/
+GeoSeg-Bench,https://tankowa.github.io/GeoSeg.github.io/
+Giovanni user interface,https://ui.adsabs.harvard.edu/abs/2024arXiv240210285H/abstract
+Git-10M,https://huggingface.co/datasets/lcybuaa/Git-10M
+HAVPlot,https://data.csiro.au/collection/csiro:54461
+HRSID,https://ieeexplore.ieee.org/document/9127939/
+HYPERVIEW,https://platform.ai4eo.eu/hyperview2/data
+IRVL328,Google не нашел результатов
+ISPRS 2D Semantic Labeling Contest,https://www.isprs.org/resources/datasets/benchmarks/UrbanSemLab/2d-sem-label-potsdam.aspx
+ISPRS Potsdam,https://www.mdpi.com/2220-9964/9/10/601
+ISPRS Vaihingen,https://www.researchgate.net/figure/ISPRS-Vaihingen-dataset-sample_fig7_376296366
+ISPRS Vaihingen and Potsdam,https://www.isprs.org/resources/datasets/benchmarks/UrbanSemLab/2d-sem-label-vaihingen.aspx
+JLSSD,https://www.semanticscholar.org/paper/CGEarthEye%3AA-High-Resolution-Remote-Sensing-Vision-Yi-Cheng/e61eb9df6230fde08598eb84c263d0ab42f77e27
+KABR: In-Situ Dataset for Kenyan Animal Behavior Recognition from Drone Videos,https://imageomics.github.io/KABR/
+LAE-1M,https://github.com/jaychempan/LAE-DINO
+LEVIR-CC,https://github.com/Chen-Yang-Liu/LEVIR-CC-Dataset
+LEVIR-CD,https://justchenhao.github.io/LEVIR/
+LEVIR-CD+,https://github.com/justchenhao/LEVIR
+LEVIR-MCI,https://github.com/Chen-Yang-Liu/Change-Agent
+LTL-Sensing,https://arxiv.org/html/2503.12191v1
+LandCover.ai,https://github.com/Junjue-Wang/LoveDA
+LandSlide4Sense,https://zenodo.org/records/10463239
+Landsat 5 and 7,https://science.nasa.gov/mission/landsat/data-overview/
+LevirSCD,https://www.emergentmind.com/topics/levirscd
+LoveDA,https://github.com/junjue-wang/loveda
+LoveDA Urban,https://www.researchgate.net/publication/355391414_LoveDA_A_Remote_Sensing_Land-Cover_Dataset_for_Domain_Adaptive_Semantic_Segmentation
+MADOS,https://marine-pollution.github.io/
+ME-RSRG,https://github.com/CV-ShuchangLyu/ME-RSRG
+MEET,https://jerrywyn.github.io/project/MEET.html
+MMM-RS,https://github.com/ljl5261/MMM-RS
+MNIST,https://github.com/pedros007/remote-sensing-datasets
+MODIS AOD,https://modis.gsfc.nasa.gov/data/
+MODIS L1B Top-Of-Atmosphere (TOA) radiance imageries,https://github.com/nasa-nccs-hpda/satvision-toa
+MONITRS,https://ieeexplore.ieee.org/document/7842596
+MPDataset,https://github.com/satellite-image-deep-learning/datasets
+MSC-France,https://www.eotdl.com/datasets/MSC-France
+MagicBathyNet,https://github.com/pagraf/MagicBathyNet
+MapData,https://github.com/kaplasak/MapGlue
+Maxar Open Data initiative,https://ieeexplore.ieee.org/document/10641130/
+MineNetCD,https://github.com/EricYu97/MineNetCD
+MonoIR-RS,https://arxiv.org/abs/2607.06552
+NWPU,https://www.researchgate.net/publication/362922323_NWPU-Captions_Dataset_and_MLCA-Net_for_Remote_Sensing_Image_Captioning
+NWPU-300,https://ieeexplore.ieee.org/document/11201031/
+NWPU-Refer,https://arxiv.org/abs/2506.03583
+NWPU-VHR-10,https://github.com/chaozhong2010/VHR-10_dataset_coco
+OLI2MSI,https://github.com/wjwjww/OLI2MSI
+OPT-RSVG,https://github.com/like413/OPT-RSVG
+OlmoEarth embeddings,https://huggingface.co/allenai/OlmoEarth-v1-Tiny
+OpenEarthMap,https://open-earth-map.org/overview.html
+OptSAR-RSVG,https://huggingface.co/datasets/JunDong-dev/OptSAR-RSVG
+PANGAEA,https://github.com/VMarsocci/pangaea-bench
+Pleiades Aircraft dataset,https://arxiv.org/abs/2505.24489
+Potsdam,https://up-rs-esp.github.io/
+Prithvi,https://github.com/NASA-IMPACT/Prithvi-EO-2.0
+RESISC45,"Сетевая ошибка: HTTPSConnectionPool(host='google.serper.dev', port=443): Read timed out. (read timeout=10)"
+RETINA,https://ieeexplore.ieee.org/document/8577175/
+RRS-10K,https://arxiv.org/abs/2607.24810
+RRSHID,https://github.com/lwCVer/RRSHID
+RRSIS-D,https://github.com/Lsan2401/RMSIN
+RS-Attribute-15M,https://openreview.net/forum?id=O2znfxqcIj
+RS-RVOS Bench,https://www.emergentmind.com/topics/rs-rvos-bench
+RS3DBench,https://rs3dbench.github.io/
+RS4P-1M,https://github.com/MiliLab/S5
+RSCC,https://openreview.net/forum?id=yn2fJYBKEB&noteId=bwQ0ynC3Ff
+RSHR-Bench,https://arxiv.org/html/2512.17319v1
+RSICD,https://github.com/201528014227051/RSICD_optimal
+RSITCD,https://arxiv.org/html/2605.30168v1
+RSMMVP,https://huggingface.co/datasets/IVUlab/RSMMVP
+RSOD,https://github.com/RSIA-LIESMARS-WHU/RSOD-Dataset-
+RST-1M,https://github.com/MiliLab/Any2Any
+RSVLTS,https://arxiv.org/pdf/2503.12490
+RSVQA xBEN,https://arxiv.org/html/2605.07562v2
+RSVideo-Bench,https://arxiv.org/abs/2608.02039
+RSWISE,https://arxiv.org/html/2509.17808v1
+RSWK,https://ieeexplore.ieee.org/document/11339476/
+ReCon1M,https://ieeexplore.ieee.org/document/11082556/
+Real-RSCM,https://arxiv.org/abs/2503.18104
+RefSegRS,https://github.com/zhu-xlab/rrsis
+RescueADI,https://ieeexplore.ieee.org/document/10849780/
+S2-Agri100,https://arxiv.org/abs/2506.18587
+SAMRS,https://neurips.cc/virtual/2023/poster/73494
+SDM-Car,https://github.com/TanedaM/SDM-Car
+SECOND,https://captain-whu.github.io/SCD/
+SECOND-CC,https://github.com/ChangeCapsInRS/SecondCC
+SEVMOD-CM,https://arxiv.org/html/2608.24715v1
+SMART-HC,https://arxiv.org/abs/2605.10739
+SPIE,https://www.grss-ieee.org/events/spie-remote-sensing-2015/
+SSDD,https://github.com/TianwenZhang0825/Official-SSDD
+SYSU,https://github.com/liumency/SYSU-CD
+SandBar,https://www.mdpi.com/2072-4292/18/1/132
+Satellogic 1m spatial resolution data,Google не нашел результатов
+Seg-Probe,https://arxiv.org/html/2608.09101v1
+Sen1Flouds11,Google не нашел результатов
+Sentinel2Cap,https://arxiv.org/abs/2605.03189
+SiFC,https://arxiv.org/html/2609.38603v1
+SomBench,https://huggingface.co/datasets/nasa-ibm-ai4science/Sombench-pretraining-data
+SpaceNet,https://github.com/spacenetchallenge
+SpaceNet 8,https://github.com/spacenetchallenge
+Streetscapes1M,https://github.com/ualsg/global-streetscapes
+TAMMI,https://arxiv.org/abs/2505.15401
+TGRS-HRRSD,https://github.com/CrazyStoneonRoad/TGRS-HRRSD-Dataset
+Thraws,https://github.com/esa-philab/pyraws
+UC Merced,https://ieeexplore.ieee.org/document/10951705/
+UCM-Caption,https://arxiv.org/html/2405.03373v2
+UCMerced,https://www.tensorflow.org/datasets/catalog/uc_merced
+VISO,https://github.com/om-ai-lab/RS5M
+VPRef,https://arxiv.org/abs/2609.16486
+VRSBench,https://github.com/lx709/VRSBench
+VRSBench VQA,https://huggingface.co/datasets/xiang709/VRSBench
+Vaihingen,https://github.com/rsdler/Remote-Sensing-Semantic-Segmentation-Dataset
+VersaD,https://github.com/opendatalab/H2RSVLM/blob/main/README.md
+VisDrone2019,https://github.com/VisDrone/VisDrone-Dataset
+WHU,https://github.com/WHU-USI3DV
+XLRS-Bench,https://github.com/AI9Stars/XLRS-Bench
+XeMap-set,https://arxiv.org/abs/2505.00738
+and SEN2NAIP benchmarks,https://arxiv.org/html/2605.09687v2
+fMoW,https://madelineloui.github.io/fmow-mm/
+fUSAR-GEOVL-1M,https://github.com/yangyifremad/SARKnowLIP
+falcon_sft,https://github.com/TianHuiLab/Falcon
+few-shot Open-EarthMap dataset,Google не нашел результатов
+iSAID,https://captain-whu.github.io/iSAID/dataset.html
+m-EuroSAT,https://github.com/phelber/EuroSAT
+real cross-sensor SEN2VENµS,Google не нашел результатов
